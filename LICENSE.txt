@@ -1,6 +1,6 @@
 VECTORFORGE WATER & PROCESS — FREE ASSET LICENSE, VERSION 1
 
-This license covers the eight SVG symbols distributed in the official
+This license covers the SVG symbols distributed in the official
 VectorForge Free release and their included state, theme and animation variants.
 
 You may use and adapt these SVG assets for personal or commercial end projects
